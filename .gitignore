@@ -1,0 +1,7 @@
+# Exemplos de cada dia
+exampleInput/
+exampleOutput/
+
+# Ficheiros de compilação
+.build/
+build/
