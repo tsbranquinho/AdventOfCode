@@ -25,7 +25,7 @@ def readCoordinates(line):
     return [(int(newleft[0]), int(newleft[1])), (int(newright[0]), int(newright[1]))]
 
 
-def part1(lines):
+def part2(lines):
     grid = [[0] * 1000 for _ in range(1000)]
     for line in lines:
         newline, action = readAction(line)
@@ -47,7 +47,7 @@ def main():
         sys.exit(f"Uso: python3 {sys.argv[0]} <caminho_do_input>")
 
     lines = inputReader(sys.argv[1])
-    print(part1(lines))
+    print(part2(lines))
 
 if __name__ == "__main__":
     main()
