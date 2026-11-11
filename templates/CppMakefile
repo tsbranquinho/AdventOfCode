@@ -27,7 +27,7 @@ all: $(TARGETS)
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) $< $(SOURCES) -o $@
 
 run: .build/part$(RUN_PART)
-	@./.build/part$(RUN_PART) ../input/input.in
+	@./.build/part$(RUN_PART) ../input/input.txt
 
 example: all
 	@python3 $(UTILS)/runExamples.py --language cpp $(if $(PART),--part $(PART)) --example "$(EXAMPLE)"
