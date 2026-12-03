@@ -28,13 +28,12 @@ def sortPositions(line):
                 counted.pop(color)
     return newPath
 
-def part1(lines):
+def part2(lines):
     newPath = sortPositions(lines[0])
     steps = 0
     position = "r"
     for color in newPath:
         taken = (COLORS[color] - COLORS[position]) % 6
-        COLORS[position] += 6
         position = color
         if taken == 0:
             taken = 6
@@ -47,7 +46,7 @@ def main():
         sys.exit(f"Uso: python3 {sys.argv[0]} <caminho_do_input>")
     
     lines = inputReader(sys.argv[1])
-    print(part1(lines))
+    print(part2(lines))
 
 if __name__ == "__main__":
     main()

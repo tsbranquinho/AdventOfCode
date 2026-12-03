@@ -16,7 +16,6 @@ def part1(lines):
     position = "r"
     for color in lines[0]:
         taken = (COLORS[color] - COLORS[position]) % 6
-        COLORS[position] += 6
         position = color
         if taken == 0:
             taken = 6
