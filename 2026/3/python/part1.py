@@ -10,21 +10,6 @@ def countHashtags(lines):
                 hashtags[(row, col)] = True
     return hashtags
 
-#def isSquare(point1, point2, point3, point4):
-#    points = [point1, point2, point3, point4]
-#    distances = []
-#    
-#    for i in range(4):
-#        for j in range(i + 1, 4):
-#            row_diff = points[i][0] - points[j][0]
-#            col_diff = points[i][1] - points[j][1]
-#            distances.append(row_diff**2 + col_diff**2)
-#    
-#    distances.sort()
-#    return (distances[0] > 0 and 
-#            distances[0] == distances[1] == distances[2] == distances[3] and
-#            distances[4] == distances[5] == 2 * distances[0])
-
 def part1(lines):
     hashtags = countHashtags(lines)
     squares = 0
